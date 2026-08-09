@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Praise Bessman — Website Designer</title>
+  <meta name="description" content="Praise Bessman — Website Designer creating modern, responsive websites and landing pages.">
+  <style>
+    :root{
+      --bg:#0b0d10; --card:#12161b; --text:#f5f7fa; --muted:#aab2bd;
+      --line:#252b33; --accent:#ffffff; --max:1120px;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:Inter,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    .wrap{max-width:var(--max);margin:auto;padding:0 24px}
+    nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+    .logo{font-weight:800;font-size:20px;letter-spacing:-.5px}
+    nav ul{display:flex;gap:28px;list-style:none;color:var(--muted);font-size:14px}
+    nav a:hover{color:var(--text)}
+    .hero{padding:110px 0 100px;display:grid;grid-template-columns:1.2fr .8fr;gap:60px;align-items:end}
+    .eyebrow{text-transform:uppercase;letter-spacing:2px;color:var(--muted);font-size:12px;margin-bottom:20px}
+    h1{font-size:clamp(52px,8vw,92px);line-height:.95;letter-spacing:-5px;max-width:850px}
+    .hero p{color:var(--muted);font-size:18px;max-width:500px;margin:25px 0 30px}
+    .buttons{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{padding:13px 20px;border:1px solid var(--line);border-radius:999px;font-weight:700;font-size:14px}
+    .btn.primary{background:var(--text);color:var(--bg);border-color:var(--text)}
+    .hero-card{border:1px solid var(--line);background:linear-gradient(145deg,#171c22,#0e1115);padding:28px;border-radius:24px;min-height:290px;display:flex;flex-direction:column;justify-content:space-between}
+    .hero-card span{color:var(--muted);font-size:13px}
+    .hero-card strong{font-size:34px;line-height:1.05}
+    section{padding:90px 0;border-top:1px solid var(--line)}
+    .section-head{display:flex;justify-content:space-between;gap:30px;align-items:end;margin-bottom:35px}
+    .section-head h2{font-size:42px;letter-spacing:-2px}
+    .section-head p{max-width:480px;color:var(--muted)}
+    .projects{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .project{border:1px solid var(--line);border-radius:22px;overflow:hidden;background:var(--card)}
+    .mock{height:230px;padding:20px;display:flex;align-items:end;background:#1b2027}
+    .mock-inner{background:#f4f4f1;color:#101216;border-radius:12px;width:100%;height:175px;padding:18px;display:flex;flex-direction:column;justify-content:space-between}
+    .mock-inner .bar{height:7px;width:45%;background:#101216;border-radius:5px}
+    .mock-inner .block{height:55px;background:#d8d8d2;border-radius:8px}
+    .project-body{padding:22px}
+    .tag{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:5px 9px;font-size:11px;color:var(--muted);margin-bottom:13px}
+    .project h3{font-size:23px;margin-bottom:7px}
+    .project p{color:var(--muted);font-size:14px}
+    .skills{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+    .skill{padding:24px;border:1px solid var(--line);border-radius:18px}
+    .skill strong{display:block;margin-bottom:8px}
+    .skill span{color:var(--muted);font-size:13px}
+    .about{display:grid;grid-template-columns:.7fr 1.3fr;gap:70px}
+    .about h2{font-size:42px;letter-spacing:-2px}
+    .about p{color:var(--muted);font-size:17px;margin-bottom:16px}
+    .contact{display:flex;justify-content:space-between;align-items:center;gap:30px}
+    .contact h2{font-size:clamp(40px,6vw,70px);letter-spacing:-3px;line-height:1}
+    footer{padding:28px 0;color:var(--muted);font-size:13px;display:flex;justify-content:space-between}
+    @media(max-width:800px){
+      nav ul{display:none}.hero{grid-template-columns:1fr;padding-top:75px}
+      .projects{grid-template-columns:1fr}.skills{grid-template-columns:1fr 1fr}
+      .about{grid-template-columns:1fr;gap:30px}.contact{display:block}.contact .buttons{margin-top:25px}
+      h1{letter-spacing:-3px}.section-head{display:block}.section-head p{margin-top:12px}
+    }
+    @media(max-width:480px){.skills{grid-template-columns:1fr}.wrap{padding:0 18px}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a class="logo" href="#">Praise Bessman</a>
+      <ul>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <header class="hero">
+      <div>
+        <div class="eyebrow">Website Designer</div>
+        <h1>Modern websites. Clear experiences.</h1>
+        <p>I’m Praise Bessman, a website designer focused on clean, responsive websites and landing pages that help businesses present themselves professionally online.</p>
+        <div class="buttons">
+          <a class="btn primary" href="#work">View my work</a>
+          <a class="btn" href="#contact">Let's connect</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <span>Currently building</span>
+        <strong>Digital experiences for modern businesses.</strong>
+        <span>Available for website design opportunities.</span>
+      </div>
+    </header>
+
+    <section id="work">
+      <div class="section-head">
+        <h2>Selected work</h2>
+        <p>Concept projects created to demonstrate my approach to layout, user experience, responsive design and conversion-focused landing pages.</p>
+      </div>
+      <div class="projects">
+        <article class="project">
+          <div class="mock"><div class="mock-inner"><div class="bar"></div><div class="block"></div><strong>HAVEN HOMES</strong></div></div>
+          <div class="project-body"><span class="tag">Concept Project · Real Estate</span><h3>Haven Homes</h3><p>A property-focused experience designed to make browsing homes and contacting an agent simple.</p></div>
+        </article>
+        <article class="project">
+          <div class="mock"><div class="mock-inner"><div class="bar"></div><div class="block"></div><strong>SUMMIT ROOFING</strong></div></div>
+          <div class="project-body"><span class="tag">Concept Project · Local Business</span><h3>Summit Roofing Co.</h3><p>A lead-generation concept built around services, trust signals and a clear quote-request journey.</p></div>
+        </article>
+        <article class="project">
+          <div class="mock"><div class="mock-inner"><div class="bar"></div><div class="block"></div><strong>BRIGHTSMILE</strong></div></div>
+          <div class="project-body"><span class="tag">Concept Project · Healthcare</span><h3>BrightSmile Dental</h3><p>A clean clinic website concept focused on services, credibility and appointment enquiries.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="section-head"><h2>What I do</h2><p>My focus is creating websites that are visually clear, easy to navigate and responsive across devices.</p></div>
+      <div class="skills">
+        <div class="skill"><strong>Website Design</strong><span>Modern layouts and polished visual systems.</span></div>
+        <div class="skill"><strong>Responsive Design</strong><span>Interfaces designed for desktop, tablet and mobile.</span></div>
+        <div class="skill"><strong>Landing Pages</strong><span>Focused pages built around a clear visitor action.</span></div>
+        <div class="skill"><strong>UI / UX</strong><span>Simple navigation and user-centered page structure.</span></div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="about">
+        <h2>About me</h2>
+        <div>
+          <p>I’m Praise Bessman, an aspiring website designer building a portfolio around modern business websites and landing pages.</p>
+          <p>I enjoy turning information into clear page structures, strong visual layouts and straightforward user journeys. I’m currently looking for opportunities where I can grow my design skills, contribute to real projects and create useful digital experiences.</p>
+          <p><strong>Note:</strong> The projects shown above are concept projects created for portfolio purposes.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="contact">
+        <h2>Let's build something useful.</h2>
+        <div class="buttons">
+          <a class="btn primary" href="mailto:ifedayopraise3@gmail.com">Email me</a>
+          <a class="btn" href="https://www.linkedin.com/in/praise-ifedayo-08b13a390" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <span>© 2026 Praise Bessman</span>
+      <span>Website Designer</span>
+    </footer>
+  </div>
+</body>
+</html>
